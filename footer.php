@@ -22,8 +22,8 @@ $columns = get_field('acf_footer_column','option');
       <div class="breadcrumbs">
         <div class="breadcrumbs__inner">
           <?php 
-                        the_breadcrumbs();
-                    ?>
+            get_template_part('components/breadcrumbs/component');
+          ?> 
         </div>
       </div>
       <?php } else { ?>
