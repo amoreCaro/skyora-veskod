@@ -1,0 +1,9 @@
+.about__content ul li a {
+    text-decoration: none;
+    color: inherit;
+    cursor: pointer;
+}
+
+.about__content ul li a:hover span {
+    opacity: 0.75;
+}
