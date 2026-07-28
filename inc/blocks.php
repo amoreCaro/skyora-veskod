@@ -61,6 +61,7 @@ function theme_acf_blocks() {
             'mode'            => 'preview',
             'icon'            => $icon,
             'keywords'        => array('innovation'),
+            'enqueue_style'   => get_template_directory_uri() . '/blocks/innovation/style.css',
         ));
 
         acf_register_block_type(array(
@@ -102,8 +103,19 @@ function theme_acf_blocks() {
             'icon'            => $icon,
             'keywords'        => array('news-about'),
         ));
+
+        acf_register_block_type(array(
+            'name'            => 'hero',
+            'title'           => 'Block - Hero',
+            'category'        => 'skyrora',
+            'render_template' => PATH . '/blocks/hero/preview.php',
+            'mode'            => 'preview',
+            'icon'            => $icon,
+            'keywords'        => array('hero'),
+        ));
     }
 }
 
 // Register blocks when ACF is initialized
 add_action('acf/init', 'theme_acf_blocks');
+

@@ -10,6 +10,7 @@ if (!defined('ABSPATH')) {
 
 ?>
 <section class="section--nextIsVideo section about-dedicated-mod js-viewport-checker checker-visible"
+
     <?php if ( get_field('dedicated_background_type') === 'image' ) : ?>
         style="background-image: url('<?php echo esc_url( wp_get_attachment_image_url( get_field('dedicated_background_image'), 'full' ) ); ?>');"
     <?php elseif ( get_field('dedicated_background_type') === 'color' ) : ?>
