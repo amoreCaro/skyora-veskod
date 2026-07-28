@@ -4,6 +4,7 @@
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
+
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
@@ -115,11 +116,11 @@
 }
 /*
 ! tailwindcss v3.4.19 | MIT License | https://tailwindcss.com
-*/
-/*
+*//*
 1. Prevent padding and border from affecting element width. (https://github.com/mozdevs/cssremedy/issues/4)
 2. Allow adding a border to an element by just adding a border-width. (https://github.com/tailwindcss/tailwindcss/pull/116)
 */
+
 *,
 ::before,
 ::after {
@@ -128,10 +129,12 @@
   border-style: solid; /* 2 */
   border-color: currentColor; /* 2 */
 }
+
 ::before,
 ::after {
   --tw-content: '';
 }
+
 /*
 1. Use a consistent sensible line-height in all browsers.
 2. Prevent adjustments of font size after orientation changes in iOS.
@@ -141,6 +144,7 @@
 6. Use the user's configured `sans` font-variation-settings by default.
 7. Disable tap highlights on iOS
 */
+
 html,
 :host {
   line-height: 1.5; /* 1 */
@@ -153,34 +157,42 @@ html,
   font-variation-settings: normal; /* 6 */
   -webkit-tap-highlight-color: transparent; /* 7 */
 }
+
 /*
 1. Remove the margin in all browsers.
 2. Inherit line-height from `html` so users can set them as a class directly on the `html` element.
 */
+
 body {
   margin: 0; /* 1 */
   line-height: inherit; /* 2 */
 }
+
 /*
 1. Add the correct height in Firefox.
 2. Correct the inheritance of border color in Firefox. (https://bugzilla.mozilla.org/show_bug.cgi?id=190655)
 3. Ensure horizontal rules are visible by default.
 */
+
 hr {
   height: 0; /* 1 */
   color: inherit; /* 2 */
   border-top-width: 1px; /* 3 */
 }
+
 /*
 Add the correct text decoration in Chrome, Edge, and Safari.
 */
+
 abbr:where([title]) {
   -webkit-text-decoration: underline dotted;
           text-decoration: underline dotted;
 }
+
 /*
 Remove the default font size and weight for headings.
 */
+
 h1,
 h2,
 h3,
@@ -190,26 +202,32 @@ h6 {
   font-size: inherit;
   font-weight: inherit;
 }
+
 /*
 Reset links to optimize for opt-in styling instead of opt-out.
 */
+
 a {
   color: inherit;
   text-decoration: inherit;
 }
+
 /*
 Add the correct font weight in Edge and Safari.
 */
+
 b,
 strong {
   font-weight: bolder;
 }
+
 /*
 1. Use the user's configured `mono` font-family by default.
 2. Use the user's configured `mono` font-feature-settings by default.
 3. Use the user's configured `mono` font-variation-settings by default.
 4. Correct the odd `em` font sizing in all browsers.
 */
+
 code,
 kbd,
 samp,
@@ -219,15 +237,19 @@ pre {
   font-variation-settings: normal; /* 3 */
   font-size: 1em; /* 4 */
 }
+
 /*
 Add the correct font size in all browsers.
 */
+
 small {
   font-size: 80%;
 }
+
 /*
 Prevent `sub` and `sup` elements from affecting the line height in all browsers.
 */
+
 sub,
 sup {
   font-size: 75%;
@@ -235,27 +257,33 @@ sup {
   position: relative;
   vertical-align: baseline;
 }
+
 sub {
   bottom: -0.25em;
 }
+
 sup {
   top: -0.5em;
 }
+
 /*
 1. Remove text indentation from table contents in Chrome and Safari. (https://bugs.chromium.org/p/chromium/issues/detail?id=999088, https://bugs.webkit.org/show_bug.cgi?id=201297)
 2. Correct table border color inheritance in all Chrome and Safari. (https://bugs.chromium.org/p/chromium/issues/detail?id=935729, https://bugs.webkit.org/show_bug.cgi?id=195016)
 3. Remove gaps between table borders by default.
 */
+
 table {
   text-indent: 0; /* 1 */
   border-color: inherit; /* 2 */
   border-collapse: collapse; /* 3 */
 }
+
 /*
 1. Change the font styles in all browsers.
 2. Remove the margin in Firefox and Safari.
 3. Remove default padding in all browsers.
 */
+
 button,
 input,
 optgroup,
@@ -272,17 +300,21 @@ textarea {
   margin: 0; /* 2 */
   padding: 0; /* 3 */
 }
+
 /*
 Remove the inheritance of text transform in Edge and Firefox.
 */
+
 button,
 select {
   text-transform: none;
 }
+
 /*
 1. Correct the inability to style clickable types in iOS and Safari.
 2. Remove default button styles.
 */
+
 button,
 input:where([type='button']),
 input:where([type='reset']),
@@ -291,62 +323,80 @@ input:where([type='submit']) {
   background-color: transparent; /* 2 */
   background-image: none; /* 2 */
 }
+
 /*
 Use the modern Firefox focus style for all focusable elements.
 */
+
 :-moz-focusring {
   outline: auto;
 }
+
 /*
 Remove the additional `:invalid` styles in Firefox. (https://github.com/mozilla/gecko-dev/blob/2f9eacd9d3d995c937b4251a5557d95d494c9be1/layout/style/res/forms.css#L728-L737)
 */
+
 :-moz-ui-invalid {
   box-shadow: none;
 }
+
 /*
 Add the correct vertical alignment in Chrome and Firefox.
 */
+
 progress {
   vertical-align: baseline;
 }
+
 /*
 Correct the cursor style of increment and decrement buttons in Safari.
 */
+
 ::-webkit-inner-spin-button,
 ::-webkit-outer-spin-button {
   height: auto;
 }
+
 /*
 1. Correct the odd appearance in Chrome and Safari.
 2. Correct the outline style in Safari.
 */
+
 [type='search'] {
   -webkit-appearance: textfield; /* 1 */
   outline-offset: -2px; /* 2 */
 }
+
 /*
 Remove the inner padding in Chrome and Safari on macOS.
 */
+
 ::-webkit-search-decoration {
   -webkit-appearance: none;
 }
+
 /*
 1. Correct the inability to style clickable types in iOS and Safari.
 2. Change font properties to `inherit` in Safari.
 */
+
 ::-webkit-file-upload-button {
   -webkit-appearance: button; /* 1 */
   font: inherit; /* 2 */
 }
+
 /*
 Add the correct display in Chrome and Safari.
 */
+
 summary {
   display: list-item;
 }
+
 /*
 Removes the default spacing and border for appropriate elements.
 */
+
 blockquote,
 dl,
 dd,
@@ -362,13 +412,16 @@ p,
 pre {
   margin: 0;
 }
+
 fieldset {
   margin: 0;
   padding: 0;
 }
+
 legend {
   padding: 0;
 }
+
 ol,
 ul,
 menu {
@@ -376,49 +429,60 @@ menu {
   margin: 0;
   padding: 0;
 }
+
 /*
 Reset default styling for dialogs.
 */
 dialog {
   padding: 0;
 }
+
 /*
 Prevent resizing textareas horizontally by default.
 */
+
 textarea {
   resize: vertical;
 }
+
 /*
 1. Reset the default placeholder opacity in Firefox. (https://github.com/tailwindlabs/tailwindcss/issues/3300)
 2. Set the default placeholder color to the user's configured gray 400 color.
 */
+
 input::-moz-placeholder, textarea::-moz-placeholder {
   opacity: 1; /* 1 */
   color: #9ca3af; /* 2 */
 }
+
 input::placeholder,
 textarea::placeholder {
   opacity: 1; /* 1 */
   color: #9ca3af; /* 2 */
 }
+
 /*
 Set the default cursor for buttons.
 */
+
 button,
 [role="button"] {
   cursor: pointer;
 }
+
 /*
 Make sure disabled buttons don't get the pointer cursor.
 */
 :disabled {
   cursor: default;
 }
+
 /*
 1. Make replaced elements `display: block` by default. (https://github.com/mozdevs/cssremedy/issues/14)
 2. Add `vertical-align: middle` to align replaced elements more sensibly by default. (https://github.com/jensimmons/cssremedy/issues/14#issuecomment-634934210)
    This can trigger a poorly considered lint error in some tools but is included by design.
 */
+
 img,
 svg,
 video,
@@ -430,14 +494,17 @@ object {
   display: block; /* 1 */
   vertical-align: middle; /* 2 */
 }
+
 /*
 Constrain images and videos to the parent width and preserve their intrinsic aspect ratio. (https://github.com/mozdevs/cssremedy/issues/14)
 */
+
 img,
 video {
   max-width: 100%;
   height: auto;
 }
+
 /* Make elements with the HTML hidden attribute stay hidden by default */
 [hidden]:where(:not([hidden="until-found"])) {
   display: none;
@@ -452,21 +519,23 @@ video {
     max-width: 1280px;
   }
 }
-.h-article {
+  .h-article {
     /* --- Основні налаштування тексту --- */
     --tw-text-opacity: 1;
     color: rgb(0 0 0 / var(--tw-text-opacity, 1));
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
   }
-.h-article:is(.dark *){
+  .h-article:is(.dark *){
   --tw-text-opacity: 1;
   color: rgb(255 255 255 / var(--tw-text-opacity, 1));
 }
-/* ===================== */
-/* Headings */
-/* ===================== */
-.h-article h1{
+
+    /* ===================== */
+    /* Headings */
+    /* ===================== */
+
+    .h-article h1{
   margin-bottom: 1.5rem;
   font-size: 32px;
   font-weight: 700;
@@ -475,31 +544,37 @@ video {
   --tw-text-opacity: 1;
   color: rgb(0 0 0 / var(--tw-text-opacity, 1));
 }
-.h-article h1:is(.dark *){
+
+    .h-article h1:is(.dark *){
   --tw-text-opacity: 1;
   color: rgb(255 255 255 / var(--tw-text-opacity, 1));
 }
-@media (min-width: 640px){
+
+    @media (min-width: 640px){
   .h-article h1{
     font-size: 36px;
   }
 }
-@media (min-width: 768px){
+
+    @media (min-width: 768px){
   .h-article h1{
     margin-bottom: 2rem;
     font-size: 42px;
   }
 }
-@media (min-width: 1024px){
+
+    @media (min-width: 1024px){
   .h-article h1{
     font-size: 48px;
   }
 }
-.h-article h1 span{
+
+      .h-article h1 span{
   --tw-text-opacity: 1;
   color: rgb(96 165 250 / var(--tw-text-opacity, 1));
 }
-.h-article h2{
+
+    .h-article h2{
   margin-bottom: 1.25rem;
   font-size: 26px;
   font-weight: 700;
@@ -508,31 +583,37 @@ video {
   --tw-text-opacity: 1;
   color: rgb(0 0 0 / var(--tw-text-opacity, 1));
 }
-.h-article h2:is(.dark *){
+
+    .h-article h2:is(.dark *){
   --tw-text-opacity: 1;
   color: rgb(255 255 255 / var(--tw-text-opacity, 1));
 }
-@media (min-width: 640px){
+
+    @media (min-width: 640px){
   .h-article h2{
     font-size: 30px;
   }
 }
-@media (min-width: 768px){
+
+    @media (min-width: 768px){
   .h-article h2{
     margin-bottom: 2rem;
     font-size: 34px;
   }
 }
-@media (min-width: 1024px){
+
+    @media (min-width: 1024px){
   .h-article h2{
     font-size: 40px;
   }
 }
-.h-article h2 span{
+
+      .h-article h2 span{
   --tw-text-opacity: 1;
   color: rgb(96 165 250 / var(--tw-text-opacity, 1));
 }
-.h-article h3{
+
+    .h-article h3{
   margin-bottom: 1rem;
   font-size: 22px;
   font-weight: 700;
@@ -540,33 +621,40 @@ video {
   --tw-text-opacity: 1;
   color: rgb(0 0 0 / var(--tw-text-opacity, 1));
 }
-.h-article h3:is(.dark *){
+
+    .h-article h3:is(.dark *){
   --tw-text-opacity: 1;
   color: rgb(255 255 255 / var(--tw-text-opacity, 1));
 }
-@media (min-width: 640px){
+
+    @media (min-width: 640px){
   .h-article h3{
     font-size: 26px;
   }
 }
-@media (min-width: 768px){
+
+    @media (min-width: 768px){
   .h-article h3{
     font-size: 28px;
   }
 }
-@media (min-width: 1024px){
+
+    @media (min-width: 1024px){
   .h-article h3{
     font-size: 32px;
   }
 }
-.h-article h3 span{
+
+      .h-article h3 span{
   --tw-text-opacity: 1;
   color: rgb(96 165 250 / var(--tw-text-opacity, 1));
 }
-/* ===================== */
-/* Text */
-/* ===================== */
-.h-article p{
+
+    /* ===================== */
+    /* Text */
+    /* ===================== */
+
+    .h-article p{
   margin-top: 1.5rem;
   margin-bottom: 1.5rem;
   font-size: 18px;
@@ -575,19 +663,22 @@ video {
   --tw-text-opacity: 1;
   color: rgb(55 65 81 / var(--tw-text-opacity, 1));
 }
-.h-article p:is(.dark *){
+
+    .h-article p:is(.dark *){
   color: rgb(255 255 255 / 0.8);
 }
-.h-article p b{
+
+      .h-article p b{
   font-weight: 600;
   --tw-text-opacity: 1;
   color: rgb(96 165 250 / var(--tw-text-opacity, 1));
 }
-.h-article p i{
+      .h-article p i{
   font-style: italic;
   opacity: 0.9;
 }
-.h-article a{
+
+    .h-article a{
   --tw-text-opacity: 1;
   color: rgb(96 165 250 / var(--tw-text-opacity, 1));
   text-decoration-line: underline;
@@ -597,32 +688,38 @@ video {
   transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
   transition-duration: 300ms;
 }
-.h-article a:hover{
+
+      .h-article a:hover{
   --tw-text-opacity: 1;
   color: rgb(0 0 0 / var(--tw-text-opacity, 1));
   text-decoration-color: rgb(0 0 0 / 0.4);
   text-underline-offset: 2px;
 }
-.h-article a:hover:is(.dark *){
+
+      .h-article a:hover:is(.dark *){
   --tw-text-opacity: 1;
   color: rgb(255 255 255 / var(--tw-text-opacity, 1));
   text-decoration-color: #fff;
 }
-/* ===================== */
-/* Media */
-/* ===================== */
-.h-article figure{
+
+    /* ===================== */
+    /* Media */
+    /* ===================== */
+
+    .h-article figure{
   position: relative;
   margin-top: 3rem;
   margin-bottom: 3rem;
   border-radius: 0.75rem;
 }
-.h-article figure picture{
+
+      .h-article figure picture{
   display: block;
   width: 100%;
   overflow: hidden;
 }
-.h-article figure img{
+
+      .h-article figure img{
   display: block;
   width: 100%;
   transition-property: all;
@@ -630,7 +727,8 @@ video {
   transition-duration: 1000ms;
   transition-timing-function: cubic-bezier(0, 0, 0.2, 1);
 }
-.h-article figure figcaption{
+
+      .h-article figure figcaption{
   padding-left: 1.25rem;
   padding-right: 1.25rem;
   padding-top: 1rem;
@@ -641,17 +739,20 @@ video {
   --tw-text-opacity: 1;
   color: rgb(107 114 128 / var(--tw-text-opacity, 1));
 }
-.h-article figure figcaption:is(.dark *){
+
+      .h-article figure figcaption:is(.dark *){
   color: rgb(255 255 255 / 0.6);
 }
-.h-article figure:hover img{
+
+      .h-article figure:hover img{
   --tw-scale-x: 1.05;
   --tw-scale-y: 1.05;
   transform: translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y));
   --tw-brightness: brightness(1.1);
   filter: var(--tw-blur) var(--tw-brightness) var(--tw-contrast) var(--tw-grayscale) var(--tw-hue-rotate) var(--tw-invert) var(--tw-saturate) var(--tw-sepia) var(--tw-drop-shadow);
 }
-.h-article figure::before {
+
+      .h-article figure::before {
         content: '';
         pointer-events: none;
         position: absolute;
@@ -662,20 +763,24 @@ video {
         transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
         transition-duration: 500ms;
       }
-/* ===================== */
-/* Lists */
-/* ===================== */
-.h-article ul{
+
+    /* ===================== */
+    /* Lists */
+    /* ===================== */
+
+    .h-article ul{
   margin-top: 2rem;
   margin-bottom: 2rem;
   list-style-type: none;
 }
-.h-article ul > :not([hidden]) ~ :not([hidden]){
+
+    .h-article ul > :not([hidden]) ~ :not([hidden]){
   --tw-space-y-reverse: 0;
   margin-top: calc(1rem * calc(1 - var(--tw-space-y-reverse)));
   margin-bottom: calc(1rem * var(--tw-space-y-reverse));
 }
-.h-article ul li{
+
+      .h-article ul li{
   position: relative;
   padding-left: 2rem;
   font-size: 18px;
@@ -683,10 +788,12 @@ video {
   --tw-text-opacity: 1;
   color: rgb(55 65 81 / var(--tw-text-opacity, 1));
 }
-.h-article ul li:is(.dark *){
+
+      .h-article ul li:is(.dark *){
   color: rgb(255 255 255 / 0.8);
 }
-.h-article ul li::before {
+
+        .h-article ul li::before {
           content: '';
           position: absolute;
           left: 0px;
@@ -696,23 +803,27 @@ video {
           --tw-bg-opacity: 1;
           background-color: rgb(96 165 250 / var(--tw-bg-opacity, 1));
         }
-.h-article ol{
+
+    .h-article ol{
   margin-top: 2rem;
   margin-bottom: 2rem;
   margin-left: 1.5rem;
   list-style-type: decimal;
 }
-.h-article ol > :not([hidden]) ~ :not([hidden]){
+
+    .h-article ol > :not([hidden]) ~ :not([hidden]){
   --tw-space-y-reverse: 0;
   margin-top: calc(1rem * calc(1 - var(--tw-space-y-reverse)));
   margin-bottom: calc(1rem * var(--tw-space-y-reverse));
 }
-.h-article ol{
+
+    .h-article ol{
   font-weight: 700;
   --tw-text-opacity: 1;
   color: rgb(96 165 250 / var(--tw-text-opacity, 1));
 }
-.h-article ol li{
+
+      .h-article ol li{
   padding-left: 0.5rem;
   font-size: 18px;
   font-weight: 400;
@@ -720,13 +831,16 @@ video {
   --tw-text-opacity: 1;
   color: rgb(55 65 81 / var(--tw-text-opacity, 1));
 }
-.h-article ol li:is(.dark *){
+
+      .h-article ol li:is(.dark *){
   color: rgb(255 255 255 / 0.8);
 }
-/* ===================== */
-/* Blockquote */
-/* ===================== */
-.h-article blockquote{
+
+    /* ===================== */
+    /* Blockquote */
+    /* ===================== */
+
+    .h-article blockquote{
   position: relative;
   margin-top: 3.5rem;
   margin-bottom: 3.5rem;
@@ -742,10 +856,12 @@ video {
   padding-left: 2rem;
   padding-right: 1.5rem;
 }
-.h-article blockquote:is(.dark *){
+
+    .h-article blockquote:is(.dark *){
   background-color: rgb(255 255 255 / 0.05);
 }
-.h-article blockquote p{
+
+      .h-article blockquote p{
   margin-top: 0px;
   margin-bottom: 0px;
   font-size: 24px;
@@ -755,11 +871,13 @@ video {
   --tw-text-opacity: 1;
   color: rgb(0 0 0 / var(--tw-text-opacity, 1));
 }
-.h-article blockquote p:is(.dark *){
+
+      .h-article blockquote p:is(.dark *){
   --tw-text-opacity: 1;
   color: rgb(255 255 255 / var(--tw-text-opacity, 1));
 }
-.h-article blockquote span{
+
+      .h-article blockquote span{
   margin-top: 1.5rem;
   display: block;
   font-family: Roboto, ui-sans-serif, system-ui;
@@ -769,11 +887,13 @@ video {
   --tw-text-opacity: 1;
   color: rgb(55 65 81 / var(--tw-text-opacity, 1));
 }
-.h-article blockquote span:is(.dark *){
+
+      .h-article blockquote span:is(.dark *){
   --tw-text-opacity: 1;
   color: rgb(255 255 255 / var(--tw-text-opacity, 1));
 }
-.h-article blockquote span a{
+
+        .h-article blockquote span a{
   font-family: Roboto, ui-sans-serif, system-ui;
   font-size: 14px;
   --tw-text-opacity: 1;
@@ -784,12 +904,14 @@ video {
   transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
   transition-duration: 300ms;
 }
-.h-article blockquote span a:hover{
+
+        .h-article blockquote span a:hover{
   --tw-text-opacity: 1;
   color: rgb(96 165 250 / var(--tw-text-opacity, 1));
   text-decoration-color: #60a5fa;
 }
-.h-article blockquote span a:is(.dark *){
+
+        .h-article blockquote span a:is(.dark *){
   --tw-text-opacity: 1;
   color: rgb(255 255 255 / var(--tw-text-opacity, 1));
   text-decoration-color: rgb(255 255 255 / 0.3);
@@ -1269,9 +1391,6 @@ video {
 .max-w-\[1200px\]{
   max-width: 1200px;
 }
-.max-w-\[130px\]{
-  max-width: 130px;
-}
 .max-w-\[1920px\]{
   max-width: 1920px;
 }
@@ -1301,6 +1420,9 @@ video {
 }
 .flex-1{
   flex: 1 1 0%;
+}
+.flex-shrink{
+  flex-shrink: 1;
 }
 .flex-shrink-0{
   flex-shrink: 0;
@@ -1420,9 +1542,6 @@ video {
 }
 .cursor-pointer{
   cursor: pointer;
-}
-.resize{
-  resize: both;
 }
 .list-decimal{
   list-style-type: decimal;
@@ -1760,9 +1879,6 @@ video {
   --tw-bg-opacity: 1;
   background-color: rgb(254 242 242 / var(--tw-bg-opacity, 1));
 }
-.bg-\[var\(--bg-color\)\]{
-  background-color: var(--bg-color);
-}
 .bg-black{
   --tw-bg-opacity: 1;
   background-color: rgb(0 0 0 / var(--tw-bg-opacity, 1));
@@ -1864,10 +1980,6 @@ video {
 }
 .stroke-white{
   stroke: #fff;
-}
-.object-contain{
-  -o-object-fit: contain;
-     object-fit: contain;
 }
 .object-cover{
   -o-object-fit: cover;
@@ -2031,9 +2143,6 @@ video {
 .pr-12{
   padding-right: 3rem;
 }
-.pr-2{
-  padding-right: 0.5rem;
-}
 .pr-4{
   padding-right: 1rem;
 }
@@ -2045,12 +2154,6 @@ video {
 }
 .pt-24{
   padding-top: 6rem;
-}
-.pt-3{
-  padding-top: 0.75rem;
-}
-.pt-4{
-  padding-top: 1rem;
 }
 .pt-6{
   padding-top: 1.5rem;
@@ -2078,9 +2181,6 @@ video {
 }
 .text-center{
   text-align: center;
-}
-.text-right{
-  text-align: right;
 }
 .font-mono{
   font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
@@ -2182,6 +2282,9 @@ video {
 }
 .uppercase{
   text-transform: uppercase;
+}
+.lowercase{
+  text-transform: lowercase;
 }
 .capitalize{
   text-transform: capitalize;
@@ -2662,6 +2765,8 @@ video {
 .\[counter-reset\:page\]{
   counter-reset: page;
 }
+
+
 .l-wrapper{
   display: flex;
   min-height: 100vh;
@@ -2669,17 +2774,20 @@ video {
   justify-content: center;
   overflow: hidden;
 }
+
 .header--white{
   --tw-bg-opacity: 1;
   background-color: rgb(255 255 255 / var(--tw-bg-opacity, 1));
   --tw-text-opacity: 1;
   color: rgb(0 0 0 / var(--tw-text-opacity, 1));
 }
+
 .header--white a,.header--white a svg{
   --tw-text-opacity: 1;
   color: rgb(0 0 0 / var(--tw-text-opacity, 1)); 
   stroke: currentColor;
 }
+
 .tab__link{
   display: inline-block;
   padding-bottom: 0.75rem;
@@ -2692,14 +2800,17 @@ video {
   transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
   transition-duration: 150ms;
 }
+
 .tab__link:hover{
   --tw-text-opacity: 1;
   color: rgb(82 82 91 / var(--tw-text-opacity, 1));
 }
+
 .tab__link:hover:is(.dark *){
   --tw-text-opacity: 1;
   color: rgb(212 212 216 / var(--tw-text-opacity, 1));
 }
+
 .tab__link--active{
   --tw-translate-y: 2px;
   transform: translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y));
@@ -2710,12 +2821,14 @@ video {
   --tw-text-opacity: 1;
   color: rgb(24 24 27 / var(--tw-text-opacity, 1));
 }
+
 .tab__link--active:is(.dark *){
   --tw-border-opacity: 1;
   border-color: rgb(244 244 245 / var(--tw-border-opacity, 1));
   --tw-text-opacity: 1;
   color: rgb(244 244 245 / var(--tw-text-opacity, 1));
 }
+
 .invalid{
   --tw-border-opacity: 1;
   border-color: rgb(239 68 68 / var(--tw-border-opacity, 1));
@@ -2725,12 +2838,15 @@ video {
   box-shadow: var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow, 0 0 #0000);
   --tw-ring-color: rgb(239 68 68 / 0.5);
 }
+
 .invalid:is(.dark *){
   --tw-border-opacity: 1;
   border-color: rgb(248 113 113 / var(--tw-border-opacity, 1));
   background-color: rgb(127 29 29 / 0.2);
   --tw-ring-color: rgb(248 113 113 / 0.4);
 }
+
+
 /* Щоб іконка всередині теж підсвітилася червоним */
 .invalid svg{
   --tw-text-opacity: 1;
@@ -2740,6 +2856,7 @@ video {
   --tw-text-opacity: 1;
   color: rgb(248 113 113 / var(--tw-text-opacity, 1));
 }
+
 /* Стан фокусу: робимо бордюр ще яскравішим */
 .invalid:focus-within:is(.dark *){
   --tw-border-opacity: 1;
@@ -2749,14 +2866,17 @@ video {
 .invalid:focus-within {
   outline: none;
 }
+
 .show {
   max-height: 500px;
   opacity: 1;
 }
+
 .open {
   opacity: 1;
   pointer-events: auto;
 }
+
 .close{
   pointer-events: none;
   opacity: 0;
@@ -2766,26 +2886,31 @@ video {
     display: none;
   }
 }
+
 .reverse > :first-child { order: 2 }
 .reverse > :last-child  { order: 1 }
+
 .h-rounded{
   height: 3rem;
   width: 3rem;
   border-radius: 1rem;
   border-bottom-left-radius: 0px;
 }
+
 @media (min-width: 768px){
   .h-rounded{
     height: 3.5rem;
     width: 3.5rem;
   }
 }
+
 @media (min-width: 1024px){
   .h-rounded{
     height: 4rem;
     width: 4rem;
   }
 }
+
 .active{
   --tw-text-opacity: 1;
   color: rgb(37 99 235 / var(--tw-text-opacity, 1));
@@ -2795,14 +2920,17 @@ video {
   pointer-events: auto;
   transform: translateX(0);
 }
+
 .lazy-img {
   filter: blur(12px);
   transition: filter 0.6s ease, transform 0.6s ease;
 }
+
 .lazy-img.is-loaded {
   filter: blur(0);
   transform: scale(1);
 }
+
 .h-fixed {
   position: fixed;
   top: 0;
@@ -2811,6 +2939,7 @@ video {
   z-index: 100;
   background-color: white;
 }
+
 .media-menu__tab{
   position: relative;
   --tw-text-opacity: 1;
@@ -2820,6 +2949,7 @@ video {
   transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
   transition-duration: 300ms;
 }
+
 .media-menu__tab::after{
   position: absolute;
   bottom: 0px;
@@ -2837,19 +2967,23 @@ video {
   --tw-content: '';
   content: var(--tw-content);
 }
+
 .media-menu__tab.active{
   --tw-text-opacity: 1;
   color: rgb(0 0 0 / var(--tw-text-opacity, 1));
 }
+
 .media-menu__tab.active::after{
   content: var(--tw-content);
   --tw-scale-x: 1;
   transform: translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y));
 }
+
 .media-menu__tab.active:is(.dark *){
   --tw-text-opacity: 1;
   color: rgb(255 255 255 / var(--tw-text-opacity, 1));
 }
+
 .btn-back{
   position: fixed;
   top: 200px;
@@ -2874,6 +3008,7 @@ video {
   transition-duration: 500ms;
   transition-timing-function: cubic-bezier(0.22,1,0.36,1);
 }
+
 .btn-back:hover{
   width: auto;
   --tw-bg-opacity: 1;
@@ -2881,6 +3016,7 @@ video {
   padding-right: 30px;
   padding-left: 25px;
 }
+
 .btn-back span{
   --tw-translate-x: 0.75rem;
   transform: translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y));
@@ -2892,12 +3028,15 @@ video {
   transition-duration: 500ms;
   transition-timing-function: cubic-bezier(0, 0, 0.2, 1);
 }
+
 .btn-back:hover span{
   --tw-translate-x: 0px;
   transform: translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y));
   opacity: 1;
   transition-delay: 150ms;
 }
+
+
 /* Ліва сторона: вилітає з легким нахилом вправо */
 @keyframes smooth-reveal {
   0% {
@@ -2913,6 +3052,7 @@ video {
     filter: blur(0) brightness(1);
   }
 }
+
 /* Права сторона: вилітає з легким нахилом вліво (дзеркально) */
 @keyframes smooth-reveal-right {
   0% {
@@ -2926,17 +3066,20 @@ video {
     filter: blur(0) brightness(1);
   }
 }
+
 .animate-card-smooth {
   opacity: 0;
   /* Використовуємо "Quintic" easing для супер-плавного гальмування */
   animation: smooth-reveal 1.8s cubic-bezier(0.23, 1, 0.32, 1) forwards;
   will-change: transform, opacity;
 }
+
 .animate-card-right {
   opacity: 0;
   animation: smooth-reveal-right 1.8s cubic-bezier(0.23, 1, 0.32, 1) forwards;
   will-change: transform, opacity;
 }
+
 /* Hover-ефект: легке піднесення та насиченість */
 .animate-card-smooth:hover,
 .animate-card-right:hover {
@@ -3075,9 +3218,6 @@ video {
 .hover\:border-blue-600:hover{
   --tw-border-opacity: 1;
   border-color: rgb(37 99 235 / var(--tw-border-opacity, 1));
-}
-.hover\:bg-\[var\(--bg-hover\)\]:hover{
-  background-color: var(--bg-hover);
 }
 .hover\:bg-black:hover{
   --tw-bg-opacity: 1;
@@ -3343,10 +3483,6 @@ video {
   --tw-border-opacity: 1;
   border-color: rgb(11 11 13 / var(--tw-border-opacity, 1));
 }
-.dark\:border-\[\#1a1a1a\]:is(.dark *){
-  --tw-border-opacity: 1;
-  border-color: rgb(26 26 26 / var(--tw-border-opacity, 1));
-}
 .dark\:border-red-400:is(.dark *){
   --tw-border-opacity: 1;
   border-color: rgb(248 113 113 / var(--tw-border-opacity, 1));
@@ -3363,9 +3499,6 @@ video {
 }
 .dark\:border-white\/30:is(.dark *){
   border-color: rgb(255 255 255 / 0.3);
-}
-.dark\:border-white\/40:is(.dark *){
-  border-color: rgb(255 255 255 / 0.4);
 }
 .dark\:border-zinc-100:is(.dark *){
   --tw-border-opacity: 1;
@@ -3398,9 +3531,6 @@ video {
 .dark\:bg-black:is(.dark *){
   --tw-bg-opacity: 1;
   background-color: rgb(0 0 0 / var(--tw-bg-opacity, 1));
-}
-.dark\:bg-transparent:is(.dark *){
-  background-color: transparent;
 }
 .dark\:bg-white:is(.dark *){
   --tw-bg-opacity: 1;
@@ -3451,10 +3581,6 @@ video {
 .dark\:text-\[\#C5C5C5\]:is(.dark *){
   --tw-text-opacity: 1;
   color: rgb(197 197 197 / var(--tw-text-opacity, 1));
-}
-.dark\:text-\[\#d5d5d5\]:is(.dark *){
-  --tw-text-opacity: 1;
-  color: rgb(213 213 213 / var(--tw-text-opacity, 1));
 }
 .dark\:text-\[var\(--icon-dark\)\]:is(.dark *){
   color: var(--icon-dark);
@@ -3591,9 +3717,6 @@ video {
 }
 .dark\:focus\:bg-white\/10:focus:is(.dark *){
   background-color: rgb(255 255 255 / 0.1);
-}
-.dark\:focus\:ring-white\/10:focus:is(.dark *){
-  --tw-ring-color: rgb(255 255 255 / 0.1);
 }
 .dark\:focus\:ring-white\/30:focus:is(.dark *){
   --tw-ring-color: rgb(255 255 255 / 0.3);
