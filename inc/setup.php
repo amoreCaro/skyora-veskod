@@ -317,5 +317,8 @@ function theme_allowed_blocks($allowed_blocks, $editor_context)
         'acf/news-about',
         'acf/hero',
         'acf/quote',
+        'acf/partners',
+        'acf/title',
+        'acf/paragraph',
     );
 }
