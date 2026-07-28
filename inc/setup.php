@@ -316,5 +316,6 @@ function theme_allowed_blocks($allowed_blocks, $editor_context)
         'acf/leaders',
         'acf/news-about',
         'acf/hero',
+        'acf/quote',
     );
 }
